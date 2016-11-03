@@ -25,4 +25,4 @@ If you start a new project you can throw away the elements you don't need on the
 [Craft Library by InVision](https://www.invisionapp.com/craft) is part of a plugin for Sketch that allows you to use symbols across multiple documents. So you don't have to copy everything into your old designs. Just import this Craft Library and start adding buttons, sliders and more to every file you want.
 
 # MacBook Pro Touch Bar
-This UI Kit includes a separate Kit for the new MacBook Pro Touch Bar. You can read more about it here.
+This UI Kit includes a separate Kit for the new MacBook Pro Touch Bar. You can read more about it [here](https://github.com/alexkaessner/macOS-UI-Kit/wiki/MacBook-Pro-Touch-Bar).
