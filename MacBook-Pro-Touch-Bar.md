@@ -8,3 +8,7 @@ Inspire yourself with the examples and create some nice Touch Bar layouts! 😉
 
 ## Craft Library
 All the standard elements are included in this Craft Library. For layout tips take a look a the Sketch file!
+
+## Links
+- [How Apple’s stock apps will use the Touch Bar on the new MacBook Pro](https://9to5mac.com/2016/11/04/macbook-pro-touch-bar-apple-apps-screenshot-gallery/) is a nice collection of screenshots from different Touch Bar usecases.  
+It shows how to nicely combine the standard elements with custom interfaces for special usecases! 👍 
