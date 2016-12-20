@@ -12,3 +12,4 @@ All the standard elements are included in this Craft Library. For layout tips ta
 ## Links
 - [How Apple’s stock apps will use the Touch Bar on the new MacBook Pro](https://9to5mac.com/2016/11/04/macbook-pro-touch-bar-apple-apps-screenshot-gallery/) is a nice collection of screenshots from different Touch Bar usecases.  
 It shows how to nicely combine the standard elements with custom interfaces for special usecases! 👍 
+- Apples own guide how to [use the Touch Bar on your MacBook Pro](https://support.apple.com/en-us/HT207055) with screenshots from the stock apps
