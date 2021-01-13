@@ -1,4 +1,4 @@
-# Follow These Steps
+# Follow These Steps to Contribute
 1. Clone this repository to your computer
 2. Create new elements in a separate Sketch file
 3. Add a new folder called “Contribute” in the repository and place the file there
