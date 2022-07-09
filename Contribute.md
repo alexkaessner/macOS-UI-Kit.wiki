@@ -1,4 +1,8 @@
-# Please Follow These Steps
+# How To Contribute
+
+In order to keep everything in place I have to manually merge contributions into the main file. So please always create a separate Sketch document and describe what you’ve changed or added.
+
+Please follow one of the steps below, to contribute to the kit.
 
 ## Way A: via Git
 
